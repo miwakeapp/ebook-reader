@@ -99,8 +99,8 @@ const fixtureMetadata = new Map<BookFixture, BookFixtureMetadata>([
   [
     EDITION_TITLE_BOOK,
     {
-      title: '52ヘルツのクジラたち【特典付き】 (中公文庫)',
-      displayTitle: '52ヘルツのクジラたち',
+      title: '［新版］余白のリズム（第Ⅱ部 合本版）〖イラスト特典付〗 (中公文庫)',
+      displayTitle: '余白のリズム（第Ⅱ部 合本版）',
       path: resolve(fixtureRoot, 'edition-title-book.epub'),
       readerText: 'この本は書名表示のテスト用です。'
     }

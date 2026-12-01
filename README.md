@@ -39,7 +39,7 @@ The sync system has been rebuilt around a single-destination model. From the new
 ### Other improvements
 
 - Furigana display settings have been simplified and combined.
-- Book titles are simplified by default to hide recognized edition, imprint, and bundled-content suffixes, with a setting to show the full stored titles.
+- Book titles are simplified by default to hide recognized edition labels, imprints, and bundled-content notices, with a setting to show the full stored titles.
 - Settings and statistics sub-pages now have their own individual URLs.
 - Book URLs are the same across multiple synced computers.
 - Links throughout the app are now able to be opened in new tabs, right-clicked, etc.
