@@ -5,7 +5,9 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "predev": "npm run generate-icons",
     "dev": "vite dev",
+    "prebuild": "npm run generate-icons",
     "build": "vite build",
     "preview": "vite preview",
     "prepare": "husky && svelte-kit sync && npm run generate-fixtures",
@@ -18,6 +20,7 @@
     "test": "npm run test:unit && npm run test:integration",
     "test:unit": "vitest run tests/unit",
     "test:integration": "playwright test",
+    "generate-icons": "pwa-assets-generator",
     "generate-fixtures": "node scripts/generate-test-fixtures.mjs"
   },
   "devDependencies": {
@@ -34,6 +37,7 @@
     "@types/path-browserify": "^1.0.3",
     "@types/webappsec-credential-management": "^0.6.9",
     "@types/wicg-file-system-access": "^2023.10.7",
+    "@vite-pwa/assets-generator": "^2.0.0",
     "eslint": "^10.4.1",
     "eslint-config-prettier": "^10.1.8",
     "eslint-import-resolver-typescript": "^4.4.5",
@@ -43,12 +47,10 @@
     "globals": "^17.6.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.0.7",
-    "png-to-ico": "^3.0.1",
     "postcss": "^8.5.15",
     "prettier": "^3.8.3",
     "prettier-plugin-svelte": "^4.1.0",
     "prettier-plugin-tailwindcss": "^0.8.0",
-    "sharp": "^0.34.5",
     "svelte": "^5.56.2",
     "svelte-check": "^4.6.0",
     "svelte-eslint-parser": "^1.8.0",

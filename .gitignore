@@ -7,7 +7,7 @@ package
 .firebaserc
 *.local
 
-# Generated from static/favicon.svg by scripts/generate-icons.mjs
+# Generated from static/favicon.svg by pwa-assets-generator
 static/apple-touch-icon.png
 static/favicon.ico
 static/icon-512x512.png
